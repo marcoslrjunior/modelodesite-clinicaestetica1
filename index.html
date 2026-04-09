@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Estética | Clínica de Beleza e Bem-Estar</title>
+    <meta name="description" content="Tratamentos estéticos avançados com um toque de cuidado e sofisticação. Revelando a sua melhor versão.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header id="navbar" class="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <img src="images/logo.png" alt="Lumina Estética Logo" id="nav-logo" class="logo-image" />
+                <span class="logo-text">Lumina</span>
+            </div>
+            
+            <nav class="nav-links">
+                <a href="#home" data-i18n="nav_home">Início</a>
+                <a href="#about" data-i18n="nav_about">Sobre</a>
+                <a href="#services" data-i18n="nav_services">Serviços</a>
+                <a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer" data-i18n="nav_contact" class="btn btn-outline">Contato</a>
+            </nav>
+
+            <div class="language-switcher">
+                <button class="lang-btn active" onclick="setLanguage('pt')">PT</button>
+                <div class="divider"></div>
+                <button class="lang-btn" onclick="setLanguage('en')">EN</button>
+            </div>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-btn" aria-label="Menu" onclick="toggleMenu()">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </button>
+        </div>
+        
+        <!-- Mobile Navigation -->
+        <nav class="mobile-nav" id="mobile-nav">
+             <a href="#home" data-i18n="nav_home" onclick="toggleMenu()">Início</a>
+             <a href="#about" data-i18n="nav_about" onclick="toggleMenu()">Sobre</a>
+             <a href="#services" data-i18n="nav_services" onclick="toggleMenu()">Serviços</a>
+             <a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer" data-i18n="nav_contact" class="btn btn-outline" onclick="toggleMenu()">Contato</a>
+             <div class="language-switcher mobile">
+                 <button class="lang-btn active" onclick="setLanguage('pt')">PT</button>
+                 <span style="color:var(--text-color)">|</span>
+                 <button class="lang-btn" onclick="setLanguage('en')">EN</button>
+             </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-left">
+                <div class="review-badge fade-in-up">
+                    <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#4285F4"/><path d="M12 2v10.5c1.38 0 2.5-1.12 2.5-2.5s-1.12-2.5-2.5-2.5c-1.38 0-2.5 1.12-2.5 2.5S8.62 12 10 12v5.5c-2.47-.53-4.5-2.55-4.5-5 0-3.87 3.13-7 7-7z" fill="#34A853"/><path d="M12 2v15.5c0 0 7-7.75 7-13 0-3.87-3.13-7-7-7-3.87 0-7 3.13-7 7 0 2.45 2.03 4.47 4.5 5v-5.5c-1.38 0-2.5-1.12-2.5-2.5z" fill="#EA4335"/><path d="M12 2v7.5c1.38 0 2.5 1.12 2.5 2.5s-1.12 2.5-2.5 2.5-2.5-1.12-2.5-2.5-1.12-2.5-2.5-2.5c0 3.87 3.13 7 7 7s7-3.13 7-7c0-3.87-3.13-7-7-7z" fill="#FBBC05"/></svg>
+                    <strong style="color:var(--dark-taupe)">4.9</strong>
+                    <span style="color:#FFC107; font-size:1.1em">★</span>
+                    <span data-i18n="hero_review">Avaliações no Google Maps</span>
+                </div>
+                
+                <h1 data-i18n="hero_title" class="fade-in-up delay-1">Sinta-se em casa. Revelando a <span class='accent-text'>Sua Melhor</span> Versão.</h1>
+                <p data-i18n="hero_subtitle" class="fade-in-up delay-2">Um espaço pensado com todo o carinho para você relaxar e cuidar de si. Nossos tratamentos combinam tecnologia e um toque de leveza.</p>
+                
+                <div class="hero-actions fade-in-up delay-3">
+                    <a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="display:inline-flex; gap:8px;">
+                        <span data-i18n="btn_book">Quero agendar meu momento</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7l7 7-7 7"/></svg>
+                    </a>
+                </div>
+                
+                <div class="hero-stats fade-in-up delay-3">
+                    <div class="hero-stat-item">
+                        <h3 style="color:var(--dark-taupe)">100%</h3>
+                        <p data-i18n="hero_stat1">Taxa de Satisfação</p>
+                    </div>
+                    <div class="hero-stat-item">
+                        <h3 style="color:var(--dark-taupe)">12+</h3>
+                        <p data-i18n="stat_exp">Anos de Experiência</p>
+                    </div>
+                    <div class="hero-stat-item">
+                        <h3 style="color:var(--dark-taupe)">1K+</h3>
+                        <p data-i18n="stat_clients">Clientes Atendidas</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-right slide-in-right delay-2">
+                <div class="hero-image-wrapper">
+                    <img src="images/proc_peeling.png" alt="Aesthetic Procedure" class="hero-main-img" />
+                    
+                    <!-- Floating Badges -->
+                    <div class="floating-badge badge-top-left">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="var(--rose-gold)"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-5" stroke="white" stroke-width="2" fill="none"/></svg>
+                        <span data-i18n="float_b1">Procedimentos Personalizados</span>
+                    </div>
+                    <div class="floating-badge badge-top-left-2">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="var(--rose-gold)"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-5" stroke="white" stroke-width="2" fill="none"/></svg>
+                        <span data-i18n="float_b2">Clínica Privativa</span>
+                    </div>
+                    
+                    <div class="floating-badge badge-bottom-left">
+                        <h4 style="color:var(--rose-gold); font-size:1.5rem; margin-bottom:4px; font-family:var(--font-heading)">50+</h4>
+                        <span data-i18n="float_b3" style="color:var(--text-light); font-size:0.85rem; font-weight: 400; max-width: 120px;">Tratamentos Estéticos Avançados</span>
+                    </div>
+                    
+                    <div class="floating-badge badge-right-middle" style="background-color: var(--rose-gold); color: white;">
+                        <h4 style="color:white; font-size:1.5rem; margin-bottom:4px; font-family:var(--font-heading)">1500+</h4>
+                        <span style="color:rgba(255,255,255,0.9); font-size:0.85rem; font-weight: 400; max-width: 120px;" data-i18n="float_b4">Recomendado por 1500+ clientes</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content fade-in-up">
+                    <span class="eyebrow" data-i18n="about_eyebrow">A Clínica</span>
+                    <h2 data-i18n="about_title">Elevando a sua beleza com <span class="accent-text">Excelência</span></h2>
+                    <p data-i18n="about_desc1">Na Lumina Estética Saudável, acreditamos que a verdadeira beleza reflete o seu bem-estar interior. Nossa missão é realçar o seu brilho natural através de tratamentos estéticos avançados, realizados por profissionais apaixonadas pelo que fazem.</p>
+                    <p data-i18n="about_desc2">Com um ambiente projetado para ser o seu refúgio de autocuidado, onde o design encontra o relaxamento, nós garantimos que a sua visita seja nada menos do que espetacular.</p>
+                </div>
+                <div class="about-image slide-in-right">
+                    <div class="image-wrapper">
+                        <!-- We will use the hero or logo as abstract representation here if needed, or just pure CSS shapes/gradients -->
+                        <div class="abstract-shape"></div>
+                        <img src="images/hero.png" id="about-img" alt="Sobre a Clínica" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="section team-section" id="team">
+        <div class="team-image-wrapper fade-in-up delay-1">
+            <div class="team-gradient-mask"></div>
+            <img src="images/team.png" alt="Equipe Lumina Estética" class="team-img" />
+        </div>
+        <div class="team-container">
+            <div class="team-content fade-in-up">
+                <span class="eyebrow" data-i18n="team_eyebrow">A Nossa Equipe</span>
+                <h2 data-i18n="team_title">Especialistas em <span class="accent-text">Você</span></h2>
+                <p data-i18n="team_desc">Nossa clínica orgulha-se de ter um time de 8 profissionais altamente qualificadas e dedicadas à estética. Muito além de extrema competência técnica, recebemos todas as clientes com sorrisos calorosos e um cuidado minucioso e autêntico em cada detalhe do dia a dia.</p>
+                <a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="margin-top:20px;" data-i18n="team_cta">Fale com nossa equipe</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section bg-light">
+        <div class="container">
+            <div class="section-header text-center fade-in-up">
+                <span class="eyebrow" data-i18n="services_eyebrow">Nossas Especialidades</span>
+                <h2 data-i18n="services_title">Tratamentos Premium</h2>
+            </div>
+            
+            <div class="carousel-container fade-in-up delay-1">
+                <div class="carousel-track" id="carousel-track">
+                    <!-- Botox -->
+                    <div class="carousel-card">
+                        <div class="card-img-wrapper"><img src="images/proc_botox.png" alt="Botox" /></div>
+                        <h3 data-i18n="srv_botox_title">Aplicação de Botox</h3>
+                        <p data-i18n="srv_botox_desc"></p>
+                    </div>
+                    <!-- Preenchimento -->
+                    <div class="carousel-card">
+                        <div class="card-img-wrapper"><img src="images/proc_filler.png" alt="Preenchimento" /></div>
+                        <h3 data-i18n="srv_filler_title">Preenchimento Facial</h3>
+                        <p data-i18n="srv_filler_desc"></p>
+                    </div>
+                    <!-- Depilação a Laser -->
+                    <div class="carousel-card">
+                        <div class="card-img-wrapper"><img src="images/proc_laser.png" alt="Depilação" /></div>
+                        <h3 data-i18n="srv_laserhair_title">Depilação a Laser</h3>
+                        <p data-i18n="srv_laserhair_desc"></p>
+                    </div>
+                    <!-- Limpeza -->
+                    <div class="carousel-card">
+                        <div class="card-img-wrapper"><img src="images/proc_clean.png" alt="Limpeza" /></div>
+                        <h3 data-i18n="srv_clean_title">Limpeza de Pele Profunda</h3>
+                        <p data-i18n="srv_clean_desc"></p>
+                    </div>
+                    <!-- Microagulhamento -->
+                    <div class="carousel-card">
+                        <div class="card-img-wrapper"><img src="images/proc_micro.png" alt="Microagulhamento" /></div>
+                        <h3 data-i18n="srv_micro_title">Microagulhamento</h3>
+                        <p data-i18n="srv_micro_desc"></p>
+                    </div>
+                    <!-- Drenagem -->
+                    <div class="carousel-card">
+                        <div class="card-img-wrapper"><img src="images/proc_drain.png" alt="Drenagem" /></div>
+                        <h3 data-i18n="srv_drainage_title">Drenagem Linfática</h3>
+                        <p data-i18n="srv_drainage_desc"></p>
+                    </div>
+                    <!-- Massagem Modeladora -->
+                    <div class="carousel-card">
+                        <div class="card-img-wrapper"><img src="images/proc_massage.png" alt="Massagem Modeladora" /></div>
+                        <h3 data-i18n="srv_massage_title">Massagem Modeladora</h3>
+                        <p data-i18n="srv_massage_desc"></p>
+                    </div>
+                    <!-- Peeling -->
+                    <div class="carousel-card">
+                        <div class="card-img-wrapper"><img src="images/proc_peeling.png" alt="Peeling" /></div>
+                        <h3 data-i18n="srv_peeling_title">Peeling Químico</h3>
+                        <p data-i18n="srv_peeling_desc"></p>
+                    </div>
+                    <!-- Harmonização -->
+                    <div class="carousel-card">
+                        <div class="card-img-wrapper"><img src="images/proc_harmonize.png" alt="Harmonização" /></div>
+                        <h3 data-i18n="srv_harmonize_title">Harmonização Facial</h3>
+                        <p data-i18n="srv_harmonize_desc"></p>
+                    </div>
+                </div>
+
+                <div class="carousel-controls">
+                    <button class="carousel-btn" onclick="scrollCarousel(-1)" aria-label="Anterior">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M15 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <button class="carousel-btn" onclick="scrollCarousel(1)" aria-label="Próximo">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust/Experience Section -->
+    <section class="section" style="background-color: var(--white);">
+        <div class="container">
+            <div class="experience-grid">
+                <div class="experience-image fade-in-up delay-1">
+                    <div class="image-wrapper-trust">
+                        <img src="images/interior.png" alt="Lumina Clinic Interior" class="interior-img" />
+                        <div class="trust-badge">
+                            <svg viewBox="0 0 24 24" width="28" height="28" stroke="var(--rose-gold)" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                            <span data-i18n="exp_badge" style="font-weight: 500; color: var(--dark-taupe);">Confiança e Cuidado</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="experience-content fade-in-up delay-2">
+                    <span class="eyebrow" data-i18n="exp_eyebrow">A Experiência</span>
+                    <h2 data-i18n="exp_title">Você está em <span class="accent-text">Boas mãos</span></h2>
+                    <p data-i18n="exp_desc">Acreditamos que todo procedimento estético deve começar com acolhimento e escuta ativa. Queremos entender as suas expectativas com carinho e franqueza. Nosso ambiente foi rigorosamente preparado para transmitir paz, conforto e a certeza de que a sua saúde será sempre a prioridade.</p>
+                    
+                    <ul class="trust-list">
+                        <li>
+                            <div class="trust-icon"><svg viewBox="0 0 24 24" width="20" height="20" stroke="var(--white)" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                            <span data-i18n="exp_item1">Avaliação criteriosa, honesta e sem julgamentos</span>
+                        </li>
+                        <li>
+                            <div class="trust-icon"><svg viewBox="0 0 24 24" width="20" height="20" stroke="var(--white)" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                            <span data-i18n="exp_item2">Produtos originais e protocolos certificados</span>
+                        </li>
+                        <li>
+                            <div class="trust-icon"><svg viewBox="0 0 24 24" width="20" height="20" stroke="var(--white)" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                            <span data-i18n="exp_item3">Acompanhamento próximo pós-procedimento</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container contact-wrapper fade-in-up">
+            <div class="contact-info">
+                <span class="eyebrow" data-i18n="contact_eyebrow">Fale Conosco</span>
+                <h2 data-i18n="contact_title">Agende sua Avaliação</h2>
+                <p data-i18n="contact_desc">Dê o primeiro passo para a sua melhor versão. Nossa equipe está pronta para tirar todas as suas dúvidas e orientar o melhor tratamento para você.</p>
+                
+                <ul class="contact-details">
+                    <li>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        <span>+55 (11) 99999-9999</span>
+                    </li>
+                    <li>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        <span>contato@luminaestetica.com</span>
+                    </li>
+                    <li>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        <span data-i18n="address">Av. Paulista, 1000 - São Paulo, SP</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="contact-form-container">
+                <form class="contact-form" onsubmit="event.preventDefault(); alert('Mensagem enviada com sucesso! / Message sent successfully!');">
+                    <div class="form-group">
+                        <label for="name" data-i18n="form_name">Nome</label>
+                        <input type="text" id="name" required class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label for="email" data-i18n="form_email">E-mail</label>
+                        <input type="email" id="email" required class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label for="message" data-i18n="form_message">Mensagem</label>
+                        <textarea id="message" rows="4" required class="form-control"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;" data-i18n="btn_send">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <span class="logo-text">Lumina</span>
+                <p data-i18n="footer_tagline">A beleza através do cuidado especializado.</p>
+            </div>
+            <div class="footer-copy">
+                &copy; 2026 Lumina Estética. <span data-i18n="footer_rights">Todos os direitos reservados.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/5511999999999" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp CTA">
+        <svg viewBox="0 0 24 24" width="28" height="28" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
